@@ -114,6 +114,18 @@ export function ProjectCase({ project, size }: { project: Project; size: { w: nu
           <p className={s.description}>{project.description}</p>
         </section>
 
+        {project.detailShot && (
+          <section className={s.block} aria-label="Game detail">
+            <h2 className={`t-data ${s.label}`}>In the game</h2>
+            <figure className={s.figure}>
+              <Image src={project.detailShot.image} alt={project.detailShot.alt}
+                width={project.detailShot.width} height={project.detailShot.height}
+                sizes="(max-width: 720px) 90vw, 720px" style={{ maxWidth: '100%', height: 'auto' }} />
+              <figcaption className={s.description}>{project.detailShot.caption}</figcaption>
+            </figure>
+          </section>
+        )}
+
         <section className={s.block} aria-labelledby="case-approach">
           <h2 id="case-approach" className={`t-data ${s.label}`}><span className={s.num}>02</span> Problem and solution</h2>
           <div className={s.pair}>

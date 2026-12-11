@@ -18,6 +18,7 @@ export interface Project {
   features: string[]
   tech: string[]
   image: string
+  detailShot?: { image: string; alt: string; caption: string; width: number; height: number }
   color: string
   liveUrl: string | null
   githubUrl: string | null
@@ -41,6 +42,36 @@ export interface SkillCategory {
 // Shipped work — client, employer and personal projects. Authored in any order;
 // the exported `projects` array below is what every surface actually reads.
 const shippedWork: Project[] = [
+  {
+    id: 'forest-run',
+    title: 'Forest Run',
+    company: 'Personal project',
+    category: 'web',
+    year: '2026',
+    featured: true,
+    tagline: 'A playable portfolio on a forest island. Take the Mustang out by day and try to outrun a werewolf at night.',
+    description: 'I built a browser game where visitors can explore my work at stops around an island. You can walk between them, drive the Mustang, ride the cruiser or take the Roadster into the air. The portfolio also opens directly from the game menu.',
+    problem: 'A driving game and a portfolio ask for different things from a visitor. Someone coming to see a project should be able to find it immediately. Someone staying to play needs a reason to keep exploring.',
+    solution: 'I gave each project a place on the island and kept a direct portfolio shortcut on screen. For players, I added Night Hunt. The werewolf can grab the side of a car, hold on as it moves and fall back onto the road when the driver shakes it off.',
+    features: [
+      'World map and guided portfolio tour with stops for individual projects',
+      'Mustang, flying Roadster and cruiser with distinct controls',
+      'Night Hunt with a transforming werewolf and animated vehicle encounters',
+      'Vehicle assets load behind the garage screen before the player enters the world',
+    ],
+    tech: ['Three.js', 'JavaScript', 'WebGL', 'glTF'],
+    image: '/images/projects/forest-run.jpg',
+    detailShot: {
+      image: '/images/projects/forest-run-howling.jpg',
+      alt: 'The Night Hunt werewolf curls its upper lip, exposing its teeth.',
+      caption: 'Animation detail from Night Hunt. The growl drives the jaw and upper lip while the claws keep their grip on the car.',
+      width: 720,
+      height: 514,
+    },
+    color: '#fa963f',
+    liveUrl: 'https://forest-rally-portfolio.vercel.app/',
+    githubUrl: null,
+  },
   {
     id: 'as-saqib',
     title: 'AS Saqib — Perfume Storefront',

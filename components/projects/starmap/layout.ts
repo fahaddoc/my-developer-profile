@@ -24,6 +24,7 @@ const POS: Record<string, { wide: [number, number]; tall: [number, number] }> = 
   kistpay:         { wide: [492, 288], tall: [200, 470] },
   'as-saqib':      { wide: [728, 214], tall: [180, 650] },
   'agent-shah-3d': { wide: [786, 306], tall: [290, 705] },
+  'forest-run':    { wide: [746, 386], tall: [376, 651] },
   // mobile
   helpers:         { wide: [312, 446], tall: [452, 302] },
   opd:             { wide: [628, 420], tall: [440, 560] },
@@ -50,6 +51,7 @@ const EDGES: { cat: Project['category']; a: string; b: string }[] = [
   { cat: 'web', a: 'khawateen', b: 'screening' }, { cat: 'web', a: 'reapagro', b: 'screening' },
   { cat: 'web', a: 'screening', b: 'eocean' }, { cat: 'web', a: 'eocean', b: 'kistpay' },
   { cat: 'web', a: 'kistpay', b: 'as-saqib' }, { cat: 'web', a: 'as-saqib', b: 'agent-shah-3d' },
+  { cat: 'web', a: 'agent-shah-3d', b: 'forest-run' },
   { cat: 'web', a: 'agent-shah-3d', b: 'sprintdock' }, { cat: 'web', a: 'sprintdock', b: 'dealdesk' },
   { cat: 'web', a: 'dealdesk', b: 'markettrail' }, { cat: 'web', a: 'markettrail', b: 'clientlane' },
   { cat: 'web', a: 'clientlane', b: 'sprintdock' },
